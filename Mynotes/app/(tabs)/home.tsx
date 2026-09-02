@@ -521,10 +521,7 @@ const Home = () => {
                     <Text style={styles.smallText}>
                         {day}, {date}
                     </Text>
-                    <Text style={styles.heading}>Your space ✨</Text>
-                    <Text style={styles.subtitle}>
-                        Capture ideas. Remember everything.
-                    </Text>
+
                 </View>
 
                 <View style={styles.headerActions}>
@@ -562,9 +559,7 @@ const Home = () => {
                         />
                     </View>
 
-                    <View style={styles.profile}>
-                        <Text style={styles.profileText}>A</Text>
-                    </View>
+
                 </View>
             </View>
 
