@@ -15,25 +15,12 @@ export default function TabLayout() {
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: false,
         tabBarButton: HapticTab,
-      }}>
+      }}
+    >
       <Tabs.Screen
         name="home"
         options={{
-          title: 'Samne wala',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color="#FF0000" />,
-        }}
-      />
-      <Tabs.Screen
-        name="explore"
-        options={{
-          title: 'doosra wala',
-          tabBarIcon: () => (
-            <IconSymbol
-              size={28}
-              name="paperplane.fill"
-              color="#FF0000"
-            />
-          ),
+          href: null,
         }}
       />
     </Tabs>
